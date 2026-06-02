@@ -1,0 +1,31 @@
+employee_id,full_name,email,role,level,department,location,manager,join_date,employment_type
+NW001,Arjun Desai,arjun.desai@northwindrobotics.in,CEO & Co-Founder,Executive,Leadership,Pune,,2018-04-01,Full-time
+NW002,Dr. Meera Krishnan,meera.krishnan@northwindrobotics.in,CTO & Co-Founder,Executive,Engineering,Pune,,2018-04-01,Full-time
+NW003,Vikram Nair,vikram.nair@northwindrobotics.in,Chief Operating Officer,Executive,Operations,Pune,NW001,2019-02-15,Full-time
+NW004,Priya Nair,priya.nair@northwindrobotics.in,VP People & Culture,VP,People & Culture,Pune,NW003,2019-06-01,Full-time
+NW005,Sandeep Joshi,sandeep.joshi@northwindrobotics.in,VP Engineering,VP,Engineering,Pune,NW002,2019-09-10,Full-time
+NW006,Neha Kulkarni,neha.kulkarni@northwindrobotics.in,VP Sales & Partnerships,VP,Sales,Pune,NW003,2020-01-20,Full-time
+NW007,Aditi Sharma,aditi.sharma@northwindrobotics.in,General Counsel,VP,Legal,Pune,NW001,2020-03-05,Full-time
+NW008,Rohan Mehta,rohan.mehta@northwindrobotics.in,Finance Controller,L4,Finance,Pune,NW003,2020-07-01,Full-time
+NW009,Karan Mehta,karan.mehta@northwindrobotics.in,Engineering Lead - NorthBot Arm,L4,Engineering,Pune,NW005,2019-11-01,Full-time
+NW010,Dr. Pooja Iyer,pooja.iyer@northwindrobotics.in,Engineering Lead - NorthNav,L4,Engineering,Bengaluru,NW005,2020-05-15,Full-time
+NW011,Suresh Nambiar,suresh.nambiar@northwindrobotics.in,Engineering Lead - NorthCare,L4,Engineering,Pune,NW005,2021-08-01,Full-time
+NW012,Riya Agarwal,riya.agarwal@northwindrobotics.in,Product Manager - NorthBot Arm,L3,Product,Pune,NW002,2021-02-01,Full-time
+NW013,Sohail Merchant,sohail.merchant@northwindrobotics.in,Product Manager - NorthNav,L3,Product,Bengaluru,NW002,2021-06-15,Full-time
+NW014,Anjali Verma,anjali.verma@northwindrobotics.in,Product Manager - NorthCare,L3,Product,Pune,NW002,2022-03-01,Full-time
+NW015,Sunita Rao,sunita.rao@northwindrobotics.in,Head of People Operations,L3,People & Culture,Pune,NW004,2020-09-01,Full-time
+NW016,Aditya Patil,aditya.patil@northwindrobotics.in,Senior Engineer - Robotics,L3,Engineering,Pune,NW009,2021-04-12,Full-time
+NW017,Kavya Reddy,kavya.reddy@northwindrobotics.in,Senior Engineer - Firmware,L3,Engineering,Hyderabad,NW009,2021-07-05,Full-time
+NW018,Manish Kumar,manish.kumar@northwindrobotics.in,Senior Engineer - ML/AI,L3,Data & AI,Bengaluru,NW010,2022-01-10,Full-time
+NW019,Deepika Rao,deepika.rao@northwindrobotics.in,Engineer - Backend,L2,Engineering,Pune,NW011,2022-08-22,Full-time
+NW020,Rahul Singh,rahul.singh@northwindrobotics.in,Engineer - Computer Vision,L2,Engineering,Bengaluru,NW010,2023-01-16,Full-time
+NW021,Preethi Subramaniam,preethi.subramaniam@northwindrobotics.in,Engineer - Embedded Systems,L2,Engineering,Hyderabad,NW009,2023-03-06,Full-time
+NW022,Nikhil Sharma,nikhil.sharma@northwindrobotics.in,Engineer - Frontend,L2,Engineering,Pune,NW011,2023-06-01,Full-time
+NW023,Zara Hussain,zara.hussain@northwindrobotics.in,Junior Engineer - QA,L1,Engineering,Hyderabad,NW010,2024-07-15,Full-time
+NW024,Tanvi Joshi,tanvi.joshi@northwindrobotics.in,Junior Engineer - Robotics,L1,Engineering,Pune,NW009,2024-08-01,Full-time
+NW025,Aryan Kapoor,aryan.kapoor@northwindrobotics.in,Sales Manager - Enterprise,L3,Sales,Bengaluru,NW006,2021-11-01,Full-time
+NW026,Ishaan Bose,ishaan.bose@northwindrobotics.in,Customer Success Manager,L2,Customer Success,Bengaluru,NW006,2022-05-09,Full-time
+NW027,Nandini Pillai,nandini.pillai@northwindrobotics.in,HR Business Partner,L2,People & Culture,Bengaluru,NW004,2022-09-19,Full-time
+NW028,Amit Kulkarni,amit.kulkarni@northwindrobotics.in,IT System Administrator,L2,IT,Pune,NW003,2021-03-22,Full-time
+NW029,Shreya Bhatt,shreya.bhatt@northwindrobotics.in,Data Analyst,L2,Data & AI,Pune,NW005,2023-02-13,Full-time
+NW030,Varun Goyal,varun.goyal@northwindrobotics.in,Marketing Manager,L3,Marketing,Pune,NW003,2022-06-27,Full-time

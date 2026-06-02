@@ -1,0 +1,91 @@
+{
+  "company": "Northwind Robotics",
+  "last_updated": "2026-01-01",
+  "products": [
+    {
+      "id": "northbot-arm-v2",
+      "name": "NorthBot Arm",
+      "version": "v2.4",
+      "category": "Collaborative Robotic Arm",
+      "status": "Generally Available",
+      "launched": "2020-03",
+      "description": "A 6-axis collaborative robotic arm designed for precision assembly and manufacturing. Safe to operate alongside humans without safety cages.",
+      "target_sectors": ["Automotive", "Electronics", "Pharmaceuticals"],
+      "specifications": {
+        "degrees_of_freedom": 6,
+        "reach_mm": 1200,
+        "payload_kg": 10,
+        "repeatability_mm": 0.02,
+        "weight_kg": 32,
+        "power_consumption_w": 350,
+        "ip_rating": "IP54",
+        "communication_protocols": ["EtherCAT", "Modbus TCP", "ROS2"]
+      },
+      "certifications": ["ISO 10218-1", "CE", "UL"],
+      "price_inr_starting": 1800000,
+      "warranty_years": 2,
+      "support_tier": "standard",
+      "customers_deployed": 87,
+      "product_manager": "Riya Agarwal",
+      "engineering_lead": "Karan Mehta"
+    },
+    {
+      "id": "northnav-amr-v3",
+      "name": "NorthNav",
+      "version": "v3.1",
+      "category": "Autonomous Mobile Robot",
+      "status": "Generally Available",
+      "launched": "2021-09",
+      "description": "An autonomous mobile robot (AMR) for warehouse and logistics operations. Uses LiDAR and camera fusion for navigation, with no infrastructure modification required.",
+      "target_sectors": ["Warehousing", "Logistics", "E-commerce Fulfillment"],
+      "specifications": {
+        "navigation": "LiDAR + RGB-D Camera Fusion",
+        "payload_kg": 300,
+        "max_speed_kmh": 6,
+        "battery_life_hours": 18,
+        "charging_time_hours": 2.5,
+        "obstacle_detection_range_m": 5,
+        "map_size_sqm_max": 50000,
+        "fleet_management": true,
+        "wms_integrations": ["SAP EWM", "Oracle WMS", "Increff", "Unicommerce"]
+      },
+      "certifications": ["CE", "IS 13252"],
+      "price_inr_starting": 2500000,
+      "warranty_years": 2,
+      "support_tier": "premium",
+      "customers_deployed": 14,
+      "warehouses_active": 14,
+      "product_manager": "Sohail Merchant",
+      "engineering_lead": "Dr. Pooja Iyer"
+    },
+    {
+      "id": "northcare-v1",
+      "name": "NorthCare",
+      "version": "v1.2",
+      "category": "Healthcare Logistics Robot",
+      "status": "Limited Availability",
+      "launched": "2024-06",
+      "description": "A patient-assist and in-hospital logistics robot developed in partnership with Apollo Hospitals. Handles medication delivery, linen transport, and supply chain tasks within hospital floors.",
+      "target_sectors": ["Healthcare", "Hospital Networks"],
+      "specifications": {
+        "payload_kg": 80,
+        "navigation": "3D LiDAR + Floor Map Learning",
+        "elevator_integration": true,
+        "antimicrobial_surface": true,
+        "remote_monitoring": true,
+        "voice_interface": true,
+        "battery_life_hours": 12
+      },
+      "certifications": ["CE Medical", "IEC 60601-1"],
+      "price_inr_starting": 3200000,
+      "warranty_years": 3,
+      "support_tier": "enterprise",
+      "partner": "Apollo Hospitals",
+      "pilot_hospitals": 3,
+      "planned_rollout_year": 2026,
+      "nursing_walk_reduction_percent": 40,
+      "product_manager": "Anjali Verma",
+      "engineering_lead": "Suresh Nambiar"
+    }
+  ]
+}

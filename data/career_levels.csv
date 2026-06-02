@@ -1,0 +1,13 @@
+level,title,track,typical_experience_years,key_expectation,promotion_criteria
+L1,Junior Engineer,Engineering IC,0-2,Executes well-defined tasks with guidance from senior engineers. Learning the codebase and development practices.,Strong performance for at least 1 year; independently completes assigned tasks; positive peer feedback
+L2,Engineer,Engineering IC,2-4,Independently owns features end-to-end. Participates in design discussions. Mentors interns.,Consistent delivery for 2+ years at L1/L2; owns at least one complete feature; demonstrates technical growth
+L3,Senior Engineer,Engineering IC,4-7,Leads technical design within a team. Mentors L1/L2 engineers. Identifies and resolves ambiguity.,Demonstrated cross-team influence; at least one successful design doc; peer recognition as a technical leader
+L4,Staff Engineer,Engineering IC,7-10,Cross-team technical influence and architecture decisions. Defines engineering standards.,Measurable impact across 2+ teams; drives adoption of best practices; recognized as domain expert
+L5,Principal Engineer,Engineering IC,10+,Company-wide technical strategy. Works directly with CTO on long-range architecture.,Rare; requires VP nomination + board-level review; typically <5 at the company
+M1,Engineering Manager,Engineering Management,5+ (with people mgmt),Manages 5-8 engineers. Responsible for team health delivery and growth.,Demonstrated interest + 6-month EM shadow program + VP approval; December cycle only
+M2,Senior Engineering Manager,Engineering Management,8+,Manages multiple teams or a large team (10-15). Works closely with Product and Design leads.,Minimum 2 years at M1; managing multiple direct reports; strong team NPS
+D1,Director of Engineering,Engineering Management,12+,Manages managers. Owns an engineering org (20-40 people). Drives org-level strategy.,Minimum 2 years at M2; VP-level nomination; rare role
+P1,Junior Product Manager,Product IC,0-2,Supports senior PMs. Writes tickets. Conducts user research.,1 year performance + strong PM craft fundamentals
+P2,Product Manager,Product IC,2-4,Owns a feature area end-to-end. Manages roadmap for one product surface.,2+ years at P1/P2; shipped at least one major feature from 0-1
+P3,Senior Product Manager,Product IC,4-7,Leads a product line. Defines strategy. Partners with engineering leads.,Cross-functional influence; owns a product with measurable business impact
+P4,Staff Product Manager,Product IC,7+,Defines product strategy across multiple product lines. Reports to CPO.,Rare; VP nomination required

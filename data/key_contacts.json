@@ -1,0 +1,80 @@
+{
+  "company": "Northwind Robotics",
+  "contacts": [
+    {
+      "name": "Arjun Desai",
+      "title": "CEO & Co-Founder",
+      "email": "arjun.desai@northwindrobotics.in",
+      "location": "Pune",
+      "open_office_hours": "Every Wednesday 5:00 PM – 6:00 PM (sign up via Calendly link on intranet)"
+    },
+    {
+      "name": "Dr. Meera Krishnan",
+      "title": "CTO & Co-Founder",
+      "email": "meera.krishnan@northwindrobotics.in",
+      "location": "Pune"
+    },
+    {
+      "name": "Priya Nair",
+      "title": "VP, People & Culture",
+      "department": "HR",
+      "email": "priya.nair@northwindrobotics.in",
+      "location": "Pune",
+      "handles": ["Hiring", "Onboarding", "Performance", "Employee Relations", "Benefits", "DEI"]
+    },
+    {
+      "name": "Sandeep Joshi",
+      "title": "VP, Engineering",
+      "department": "Engineering",
+      "email": "sandeep.joshi@northwindrobotics.in",
+      "location": "Pune"
+    },
+    {
+      "name": "Rohan Mehta",
+      "title": "Finance Controller",
+      "department": "Finance",
+      "email": "rohan.mehta@northwindrobotics.in",
+      "location": "Pune",
+      "handles": ["Payroll", "Reimbursements", "ESOPs", "Tax documents (Form 16)"],
+      "open_office_hours": "First Tuesday of every month, 3:00 PM – 4:00 PM"
+    },
+    {
+      "name": "Aditi Sharma",
+      "title": "General Counsel",
+      "department": "Legal",
+      "email": "aditi.sharma@northwindrobotics.in",
+      "location": "Pune",
+      "handles": ["Compliance", "Contracts", "Confidentiality", "Conflict of Interest disclosures", "DPDPA"]
+    },
+    {
+      "name": "Sunita Rao",
+      "title": "Head of People Operations & ICC Presiding Officer",
+      "department": "People & Culture",
+      "email": "icc@northwindrobotics.in",
+      "location": "Pune",
+      "handles": ["POSH Act complaints", "Internal Complaints Committee (ICC)"]
+    },
+    {
+      "name": "IT Helpdesk",
+      "title": "IT Support",
+      "department": "IT",
+      "email": "it@northwindrobotics.in",
+      "location": "All offices",
+      "handles": ["Laptop issues", "Software access", "MDM", "VPN", "New device setup"]
+    },
+    {
+      "name": "Ethics Hotline",
+      "title": "Anonymous Reporting Channel",
+      "email": "ethics@northwindrobotics.in",
+      "anonymous_web_form": "intranet → Ethics & Compliance → Report a Concern",
+      "monitored_by": "General Counsel + Independent Board Member",
+      "handles": ["Code of conduct violations", "Fraud", "Harassment", "Data breaches"]
+    },
+    {
+      "name": "Security Team",
+      "title": "Information Security",
+      "email": "security@northwindrobotics.in",
+      "handles": ["Data breaches", "Phishing", "Unauthorized access", "Device security"]
+    }
+  ]
+}

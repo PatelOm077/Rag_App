@@ -1,0 +1,69 @@
+{
+  "company": "Northwind Robotics",
+  "total_headcount": 340,
+  "offices": [
+    {
+      "id": "pune-hq",
+      "city": "Pune",
+      "type": "Headquarters",
+      "headcount": 210,
+      "address": "4th Floor, Cerebrum IT Park, Kalyani Nagar, Pune 411014",
+      "established": "2018",
+      "departments_present": [
+        "Engineering", "Product", "Sales", "Marketing", "People & Culture",
+        "Finance", "Legal", "IT", "Operations", "Hardware Lab"
+      ],
+      "facilities": [
+        "Hardware prototyping lab (1200 sqft)",
+        "Demo floor with live NorthBot Arm setup",
+        "Cafeteria (subsidized meals)",
+        "Gym (on-site)",
+        "2 large conference rooms, 6 huddle rooms",
+        "Parent room",
+        "Quiet focus pods"
+      ],
+      "in_office_days": ["Tuesday", "Thursday"],
+      "parking": "Free for all employees",
+      "nearest_metro": "Ramwadi (Purple Line, 800m)"
+    },
+    {
+      "id": "bengaluru",
+      "city": "Bengaluru",
+      "type": "Engineering & Partnerships Hub",
+      "headcount": 95,
+      "address": "WeWork Galaxy, 43 Residency Road, Bengaluru 560025",
+      "established": "2021",
+      "departments_present": [
+        "Engineering", "Data & AI", "Partnerships", "Customer Success"
+      ],
+      "facilities": [
+        "Hot-desking + 15 dedicated desks",
+        "3 conference rooms",
+        "Cafeteria (WeWork shared)",
+        "Event space (can host up to 80 people)"
+      ],
+      "in_office_days": ["Tuesday", "Thursday"],
+      "parking": "Paid parking (reimbursed by Northwind)",
+      "nearest_metro": "M.G. Road (Green Line, 400m)"
+    },
+    {
+      "id": "hyderabad-remote-hub",
+      "city": "Hyderabad",
+      "type": "Remote Hub",
+      "headcount": 35,
+      "address": "IndiQube Edge, Financial District, Nanakramguda, Hyderabad 500032",
+      "established": "2023",
+      "departments_present": [
+        "Engineering", "QA", "Support"
+      ],
+      "facilities": [
+        "Hot-desking (booked via app)",
+        "2 meeting rooms",
+        "Common lounge"
+      ],
+      "in_office_days": "Flexible (no fixed days required)",
+      "parking": "Available in building",
+      "notes": "Remote hub employees join the Pune All-Hands virtually and fly in once per quarter for team week."
+    }
+  ]
+}

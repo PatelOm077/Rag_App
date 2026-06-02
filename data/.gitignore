@@ -1,0 +1,18 @@
+
+.env
+
+# python
+__pycache__/
+*.pyc
+.venv/
+
+# generated vector store (rebuilds from your docs)
+chroma_db/
+
+# build/dist + editor/OS junk
+.dist/
+dist/
+build/
+.vscode/
+.DS_Store
+Thumbs.db
